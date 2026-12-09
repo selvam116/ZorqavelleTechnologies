@@ -1,0 +1,76 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Portfolio | Zorqavelle Technologies</title>
+    <link rel="stylesheet" href="{% static 'website/css/style.css' %}">
+    <link rel="icon" type="image/png" href="{% static 'website/images/favicon.png' %}">
+</head>
+<body>
+
+<header>
+    <div class="logo">ZORQAVELLE</div>
+    
+<nav>
+    <a href="/">Home</a>
+    <a href="/about/">About</a>
+    <a href="/services/">Services</a>
+    <a href="/portfolio/">Portfolio</a>
+    <a href="/#contact">Contact</a>
+</nav>
+
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>Our Selected Projects</h1>
+        <p>
+            Exploring ideas and building digital solutions
+            through technology and innovation.
+        </p>
+    </div>
+</section>
+
+<section class="section">
+    <h2>Our Work</h2>
+    <p>Some of the projects developed by our team.</p>
+
+    <div class="services">
+
+        <div class="service-card">
+            <h3>TechNova</h3>
+            <p>
+                A technology information website featuring
+                technology articles, AI tools, software and tutorials.
+            </p>
+            <p><strong>Technology:</strong> Python, Django, HTML, CSS</p>
+        </div>
+
+        <div class="service-card">
+            <h3>ShopEase</h3>
+            <p>
+                An e-commerce website with product browsing,
+                search, cart, wishlist, reviews and order management.
+            </p>
+            <p><strong>Technology:</strong> Python, Django, SQLite, HTML, CSS</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="section">
+    <h2>Let's Build Something Great</h2>
+    <p>Have an idea? Let's turn it into a digital solution.</p>
+    <br>
+    <a href="/#contact" class="btn">Start a Project</a>
+</section>
+
+<footer>
+    <p>© 2026 Zorqavelle Technologies. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>

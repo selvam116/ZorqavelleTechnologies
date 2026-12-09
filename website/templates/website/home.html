@@ -1,0 +1,166 @@
+
+{% load static %}
+<link rel="stylesheet" href="{% static 'website/css/style.css' %}">
+<link rel="icon" type="image/png" href="{% static 'website/images/favicon.png' %}">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zorqavelle Technologies | Digital Innovation</title>
+
+    
+</head>
+
+<body>
+
+<header>
+    <a href="/" class="brand">
+        <img src="{% static 'website/images/logo.png' %}"
+             alt="Zorqavelle Technologies Logo">
+    </a>
+
+    <nav>
+        <a href="/">Home</a>
+        <a href="/about/">About</a>
+        <a href="/services/">Services</a>
+        <a href="/portfolio/">Portfolio</a>
+        <a href="/#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>Engineering a Smarter Digital Future.</h1>
+
+        <p>
+            We build powerful websites, innovative software
+            and intelligent digital solutions that help
+            businesses grow and succeed.
+        </p>
+
+        <a href="#services" class="btn">Explore Our Services</a>
+    </div>
+</section>
+
+<section class="section" id="about">
+    <h2>About Zorqavelle</h2>
+
+    <p>
+        Zorqavelle Technologies is a digital technology company
+        focused on creating modern, reliable and innovative
+        digital experiences for businesses.
+    </p>
+</section>
+
+<section class="section" id="services">
+    <h2>Our Services</h2>
+
+    <p>Technology solutions designed for your business growth.</p>
+
+    <div class="services">
+
+        <div class="service-card">
+            <h3>Web Development</h3>
+            <p>Modern, responsive and professional business websites.</p>
+        </div>
+
+        <div class="service-card">
+            <h3>Software Development</h3>
+            <p>Custom software solutions for business requirements.</p>
+        </div>
+
+        <div class="service-card">
+            <h3>E-Commerce</h3>
+            <p>Powerful online shopping platforms for your business.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="section" id="contact">
+    
+<section class="section" id="contact">
+
+    <h2>Let's Build Something Great</h2>
+
+    <p>Have a project in mind? Let's work together.</p>
+
+    {% if messages %}
+        {% for message in messages %}
+            <p style="color: green; margin: 15px;">
+                {{ message }}
+            </p>
+        {% endfor %}
+    {% endif %}
+
+    <form method="POST" style="max-width:600px; margin:30px auto;">
+
+        {% csrf_token %}
+
+        <input type="text"
+               name="name"
+               placeholder="Your Name"
+               required
+               style="width:100%; padding:14px; margin:10px 0;">
+
+        <input type="email"
+               name="email"
+               placeholder="Your Email"
+               required
+               style="width:100%; padding:14px; margin:10px 0;">
+
+        <input type="text"
+               name="subject"
+               placeholder="Subject"
+               required
+               style="width:100%; padding:14px; margin:10px 0;">
+
+        <textarea name="message"
+                  placeholder="Your Message"
+                  required
+                  rows="5"
+                  style="width:100%; padding:14px; margin:10px 0;"></textarea>
+
+        <button type="submit" class="btn"
+                style="border:none; cursor:pointer;">
+            Send Message
+        </button>
+
+    </form>
+
+</section>
+
+<footer class="main-footer">
+
+    <h2 style="color: white !important;">
+        ZORQAVELLE TECHNOLOGIES
+    </h2>
+
+    <p style="color: white;">
+        Engineering a Smarter Digital Future.
+    </p>
+
+    <div class="footer-links">
+        <a href="/" style="color: white !important;">Home</a>
+        <a href="/about/" style="color: white !important;">About</a>
+        <a href="/services/" style="color: white !important;">Services</a>
+        <a href="/portfolio/" style="color: white !important;">Portfolio</a>
+    </div>
+
+    <div class="social-links">
+        <a href="https://www.linkedin.com/" target="_blank"
+           style="color: #60a5fa !important;">LinkedIn</a>
+
+        <a href="https://www.instagram.com/" target="_blank"
+           style="color: #60a5fa !important;">Instagram</a>
+
+        <a href="https://www.facebook.com/" target="_blank"
+           style="color: #60a5fa !important;">Facebook</a>
+    </div>
+
+    <p class="copyright" style="color: white;">
+        © 2026 Zorqavelle Technologies. All Rights Reserved.
+    </p>
+
+</footer>
